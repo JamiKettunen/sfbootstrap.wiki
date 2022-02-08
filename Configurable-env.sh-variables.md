@@ -5,9 +5,9 @@
 | `DEVICE` | Device board name | `dumpling`, `sagit`, `espressowifi` |
 | `DEVICE_PRETTY` | Device board fancy name | `5T`, `Mi 6`, `Galaxy Tab 2 (Wi-Fi)` |
 | `PORT_ARCH` | Architecture to use for userspace, should matches the device's CPU or its 32-bit variant | `aarch64`, `armv7hl`, `i486` |
-| `SOC` | Manufacturer of the SoC (system on a chip) or CPU, unused by `sfbootstrap` for now | `qcom`, `mediatek`, `other` |
 | `PORT_TYPE` | Distinguish between native Linux and Android HAL based ports, only `hybris` is tested extensively for now | `hybris`, `native` |
 | `RELEASE` | Sailfish OS release to build a rootfs for | `4.3.0.12`, `4.2.0.21` |
+| `SOC` | Manufacturer of the SoC (system on a chip) or CPU, unused by `sfbootstrap` for now | `qcom`, `mediatek`, `other` |
 | `HYBRIS_VER` | (For `hybris` `PORT_TYPE`'s) base LineageOS version number | `15.1`, `16.0`, `17.1` |
 | `ANDROID_MAJOR_VERSION` | (Optional) major Android HAL version number, defaults to derived value from `$HYBRIS_VER` | `8`, `9`, `10` |
 | `HABUILD_DEVICE` | (Optional) device codename during `hybris` HAL builds, defaults to `$DEVICE` | `dumpling`, `sagit`, `espressowifi` |
